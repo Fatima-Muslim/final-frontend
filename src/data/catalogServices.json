@@ -1,0 +1,122 @@
+[
+  {
+    "id": "cat-svc-1",
+    "title": "House Cleaning",
+    "category": "Home Services",
+    "pricePKR": "PKR 1,500 – 4,500",
+    "providerId": "prov-2",
+    "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80",
+    "fallbackImage": "/images/cleaning.jpg",
+    "badge": "20% OFF"
+  },
+  {
+    "id": "cat-svc-2",
+    "title": "Plumbing",
+    "category": "Home Services",
+    "pricePKR": "PKR 1,200 – 3,800",
+    "providerId": "prov-5",
+    "image": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=800&q=80",
+    "fallbackImage": "/images/hero-home.jpg",
+    "badge": "Same Day"
+  },
+  {
+    "id": "cat-svc-3",
+    "title": "Electrician",
+    "category": "Home Services",
+    "pricePKR": "PKR 1,500 – 3,500",
+    "providerId": "prov-1",
+    "image": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80",
+    "fallbackImage": "/images/ac-electric.jpg",
+    "badge": "Certified"
+  },
+  {
+    "id": "cat-svc-4",
+    "title": "AC Repair",
+    "category": "Home Services",
+    "pricePKR": "PKR 1,800 – 4,500",
+    "providerId": "prov-1",
+    "image": "https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&w=800&q=80",
+    "fallbackImage": "/images/ac-electric.jpg",
+    "badge": "Popular"
+  },
+  {
+    "id": "cat-svc-5",
+    "title": "Nurse at Home",
+    "category": "Health",
+    "pricePKR": "PKR 3,000 – 6,000",
+    "providerId": "prov-3",
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80",
+    "fallbackImage": "/images/nurse.jpg",
+    "badge": "24/7 Care"
+  },
+  {
+    "id": "cat-svc-6",
+    "title": "Doctor Visit",
+    "category": "Health",
+    "pricePKR": "PKR 3,500 – 6,500",
+    "providerId": "prov-3",
+    "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80",
+    "fallbackImage": "/images/nurse.jpg",
+    "badge": "PMDC Verified"
+  },
+  {
+    "id": "cat-svc-7",
+    "title": "Physiotherapy",
+    "category": "Health",
+    "pricePKR": "PKR 2,800 – 4,500",
+    "providerId": "prov-4",
+    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80",
+    "fallbackImage": "/images/physio.jpg",
+    "badge": "DPT Licensed"
+  },
+  {
+    "id": "cat-svc-8",
+    "title": "Carpenter",
+    "category": "Home Services",
+    "pricePKR": "PKR 1,500 – 4,000",
+    "providerId": "prov-5",
+    "image": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80",
+    "fallbackImage": "/images/hero-home.jpg",
+    "badge": "Skilled"
+  },
+  {
+    "id": "cat-svc-9",
+    "title": "Painter",
+    "category": "Home Services",
+    "pricePKR": "PKR 2,500 – 8,000",
+    "providerId": "prov-2",
+    "image": "https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=800&q=80",
+    "fallbackImage": "/images/cleaning.jpg",
+    "badge": "Clean Finish"
+  },
+  {
+    "id": "cat-svc-10",
+    "title": "Salon at Home",
+    "category": "Health",
+    "pricePKR": "PKR 2,500 – 5,500",
+    "providerId": "prov-6",
+    "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80",
+    "fallbackImage": "/images/salon.jpg",
+    "badge": "Hygienic"
+  },
+  {
+    "id": "cat-svc-11",
+    "title": "Pest Control",
+    "category": "Home Services",
+    "pricePKR": "PKR 2,000 – 5,000",
+    "providerId": "prov-2",
+    "image": "https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?auto=format&fit=crop&w=800&q=80",
+    "fallbackImage": "/images/cleaning.jpg",
+    "badge": "Eco Safe"
+  },
+  {
+    "id": "cat-svc-12",
+    "title": "Lab Test at Home",
+    "category": "Health",
+    "pricePKR": "PKR 1,200 – 4,500",
+    "providerId": "prov-4",
+    "image": "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=80",
+    "fallbackImage": "/images/physio.jpg",
+    "badge": "Fast Report"
+  }
+]

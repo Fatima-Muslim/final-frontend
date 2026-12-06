@@ -1,0 +1,132 @@
+{
+  "categories": [
+    {
+      "id": "home-services",
+      "name": "Home Services",
+      "urduName": "گھریلو خدمات",
+      "description": "AC repair, plumbing, deep cleaning, carpentry, and electrical care.",
+      "image": "/images/cleaning.jpg",
+      "countLabel": "45+ Verified Specialists"
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "urduName": "صحت کی خدمات",
+      "description": "Registered home nurses, physiotherapy, elder care, and wellness visits.",
+      "image": "/images/nurse.jpg",
+      "countLabel": "30+ Licensed Clinicians"
+    },
+    {
+      "id": "bills-topups",
+      "name": "Bills & Top-ups",
+      "urduName": "بلز اور ٹاپ اپس",
+      "description": "Doorstep utility bill assistance, mobile top-ups, and verified receipts.",
+      "image": "/images/hero-home.jpg",
+      "countLabel": "Fast & Receipt-Verified"
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "urduName": "تعلیم اور ٹیوشن",
+      "description": "Certified home tutors for O/A Levels, primary classes, Urdu, and Quran.",
+      "image": "/images/physio.jpg",
+      "countLabel": "25+ Vetted Educators"
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-1",
+      "title": "Home Deep Cleaning",
+      "category": "Home Services",
+      "price": 3500,
+      "image": "/images/cleaning.jpg",
+      "providerId": "prov-2"
+    },
+    {
+      "id": "svc-2",
+      "title": "Same-Day AC Repair",
+      "category": "Home Services",
+      "price": 2200,
+      "image": "/images/ac-electric.jpg",
+      "providerId": "prov-1"
+    },
+    {
+      "id": "svc-3",
+      "title": "Nurse at Home",
+      "category": "Health",
+      "price": 3000,
+      "image": "/images/nurse.jpg",
+      "providerId": "prov-3"
+    },
+    {
+      "id": "svc-4",
+      "title": "Physiotherapy Session",
+      "category": "Health",
+      "price": 2800,
+      "image": "/images/physio.jpg",
+      "providerId": "prov-4"
+    },
+    {
+      "id": "svc-5",
+      "title": "Plumbing & Leak Fix",
+      "category": "Home Services",
+      "price": 1800,
+      "image": "/images/hero-home.jpg",
+      "providerId": "prov-5"
+    },
+    {
+      "id": "svc-6",
+      "title": "Utility Bills & Top-up Concierge",
+      "category": "Bills & Top-ups",
+      "price": 300,
+      "image": "/images/hero-home.jpg",
+      "providerId": "prov-7"
+    },
+    {
+      "id": "svc-7",
+      "title": "1-on-1 Home Tuition",
+      "category": "Education",
+      "price": 2500,
+      "image": "/images/cleaning.jpg",
+      "providerId": "prov-8"
+    },
+    {
+      "id": "svc-8",
+      "title": "At-Home Salon & Wellness",
+      "category": "Health",
+      "price": 3200,
+      "image": "/images/salon.jpg",
+      "providerId": "prov-6"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "name": "Hina Farooq",
+      "city": "Lahore",
+      "service": "Home Deep Cleaning",
+      "quote": "Sana & Zainab's team arrived on time and left every room spotless. Transparent pricing with zero surprises."
+    },
+    {
+      "id": "t2",
+      "name": "Kamran Siddiqui",
+      "city": "Islamabad",
+      "service": "Nurse at Home",
+      "quote": "Nurse Ayesha cared for my father after surgery with remarkable warmth and clinical precision."
+    },
+    {
+      "id": "t3",
+      "name": "Mariam Raza",
+      "city": "Karachi",
+      "service": "Physiotherapy",
+      "quote": "Dr. Hamza's home mobility sessions helped my mother walk confidently within three weeks."
+    },
+    {
+      "id": "t4",
+      "name": "Saad Mansoor",
+      "city": "Lahore",
+      "service": "AC Repair",
+      "quote": "Booked Tariq in the morning and our inverter AC was serviced and cooling properly by afternoon."
+    }
+  ]
+}
